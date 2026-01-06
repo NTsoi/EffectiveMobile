@@ -1,0 +1,19 @@
+{
+    "name": "user-service-test-task",
+    "version": "1.0.0",
+    "type": "commonjs",
+    "scripts": {
+        "dev": "node src/server.js",
+        "prisma": "prisma"
+    },
+    "dependencies": {
+        "@prisma/client": "^5.7.1",
+        "bcrypt": "^5.1.0",
+        "dotenv": "^16.4.1",
+        "express": "^4.22.1",
+        "jsonwebtoken": "^9.0.2"
+    },
+    "devDependencies": {
+        "prisma": "^5.7.1"
+    }
+}
